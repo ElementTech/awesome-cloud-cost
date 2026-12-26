@@ -56,6 +56,10 @@ A curated list of awesome tips, tricks and hacks for saving cost on the cloud
 
 - Filter your logs, metrics and traces before they reach your monitoring solution. In almost all solutions, SaaS or not, you're being charged for their storage or ingestion.
 Fl
+
+- Upgrade Kubernetes and database versions before they leave standard support. Cloud providers keep old versions running but charge an extra fee for them. An [EKS](https://docs.aws.amazon.com/eks/latest/userguide/kubernetes-versions.html) cluster in extended support costs $0.60 an hour instead of $0.10, and extended support is on by default. [RDS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/extended-support-charges.html), [Cloud SQL for MySQL](https://cloud.google.com/sql/docs/mysql/extended-support), [Azure Database for MySQL](https://learn.microsoft.com/en-us/azure/mysql/concepts-version-policy) and [Azure Database for PostgreSQL](https://learn.microsoft.com/en-us/azure/postgresql/configure-maintain/extended-support) also charge once a version passes its standard support date. On [GKE](https://cloud.google.com/kubernetes-engine/pricing) (Extended channel) and [AKS](https://learn.microsoft.com/en-us/azure/aks/long-term-support) (Premium tier with long-term support) the extra fee is opt-in.
+  - [XiiOps Scanner](https://github.com/XiiOps/xiiops-scanner) - Read-only scanner that finds extended-support fees for old Kubernetes and database versions on AWS, Google Cloud and Azure, and shows the monthly cost of each.
+
 ## GCP
 
 ### Compute
